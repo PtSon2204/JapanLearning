@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docker", "docker", "{CC3C684B-BB3A-42DE-9001-FDA43C354A98}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{B99DFD8C-E303-4421-BC8D-BC8C28F03ECA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B624B885-7E7D-4B2C-88F2-EBBEFA0546B1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C7A927DC-7033-470E-AA1A-1E76EE8AFF49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JapanLearning.API", "JapanLearning.API\JapanLearning.API.csproj", "{0712D21D-B76B-4843-B5D0-E7FECF4BAA8A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JapanLearning.Application", "JapanLearning.Application\JapanLearning.Application.csproj", "{66951DD5-62F1-49FA-A938-89C8F306F334}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JapanLearning.Domain", "JapanLearning.Domain\JapanLearning.Domain.csproj", "{8CA581F6-F64D-40C0-8020-653CB5A67678}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JapanLearning.Infastructure", "JapanLearning.Infastructure\JapanLearning.Infastructure.csproj", "{392AE39B-93C3-4E78-8EE6-F4BB353EF9AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0712D21D-B76B-4843-B5D0-E7FECF4BAA8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0712D21D-B76B-4843-B5D0-E7FECF4BAA8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0712D21D-B76B-4843-B5D0-E7FECF4BAA8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0712D21D-B76B-4843-B5D0-E7FECF4BAA8A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66951DD5-62F1-49FA-A938-89C8F306F334}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66951DD5-62F1-49FA-A938-89C8F306F334}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66951DD5-62F1-49FA-A938-89C8F306F334}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66951DD5-62F1-49FA-A938-89C8F306F334}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CA581F6-F64D-40C0-8020-653CB5A67678}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CA581F6-F64D-40C0-8020-653CB5A67678}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CA581F6-F64D-40C0-8020-653CB5A67678}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CA581F6-F64D-40C0-8020-653CB5A67678}.Release|Any CPU.Build.0 = Release|Any CPU
+		{392AE39B-93C3-4E78-8EE6-F4BB353EF9AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{392AE39B-93C3-4E78-8EE6-F4BB353EF9AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{392AE39B-93C3-4E78-8EE6-F4BB353EF9AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{392AE39B-93C3-4E78-8EE6-F4BB353EF9AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0712D21D-B76B-4843-B5D0-E7FECF4BAA8A} = {B624B885-7E7D-4B2C-88F2-EBBEFA0546B1}
+		{66951DD5-62F1-49FA-A938-89C8F306F334} = {B624B885-7E7D-4B2C-88F2-EBBEFA0546B1}
+		{8CA581F6-F64D-40C0-8020-653CB5A67678} = {B624B885-7E7D-4B2C-88F2-EBBEFA0546B1}
+		{392AE39B-93C3-4E78-8EE6-F4BB353EF9AA} = {B624B885-7E7D-4B2C-88F2-EBBEFA0546B1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {32958B65-CFAC-4A39-B404-C7DBB4000747}
+	EndGlobalSection
+EndGlobal

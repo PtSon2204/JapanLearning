@@ -3,13 +3,27 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
 
+# =============================================================================
+#  🔐  SECURITY — Environment & Secret Files (NEVER commit these!)
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.env
+**/.env
+**/.env.*
+!**/.env.example
+secrets.json
+appsettings.*.json
+!appsettings.Development.json
+!appsettings.json
+
 # User-specific files
 *.rsuser
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
-*.env
 
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
@@ -427,3 +441,30 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# =============================================================================
+#  🐳  DOCKER
+# =============================================================================
+.dockerignore
+
+# =============================================================================
+#  📋  LOGS — Runtime logs (không commit log thật)
+# =============================================================================
+logs/
+*.log
+!**/*.log.example
+
+# =============================================================================
+#  🔑  CERTIFICATES & KEYS
+# =============================================================================
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# =============================================================================
+#  📦  PUBLISH OUTPUT
+# =============================================================================
+**/publish/
+**/published/

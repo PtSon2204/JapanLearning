@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- ==================== NuGet Packages ==================== -->
+  <ItemGroup>
+    <!-- Environment (.env file loader) -->
+    <PackageReference Include="DotNetEnv" Version="3.1.1" />
+
+    <!-- Authentication JWT -->
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.16" />
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.19.1" />
+
+    <!-- Swagger / OpenAPI -->
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+
+    <!-- Logging -->
+    <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+    <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+
+    <!-- SignalR (built-in, no extra package needed for .NET 8) -->
+
+    <!-- Rate Limiting (built-in AspNetCore, no extra package needed) -->
+  </ItemGroup>
+
+  <!-- ==================== Project References ==================== -->
+  <ItemGroup>
+    <ProjectReference Include="..\JapanLearning.Application\JapanLearning.Application.csproj" />
+    <ProjectReference Include="..\JapanLearning.Infastructure\JapanLearning.Infastructure.csproj" />
+  </ItemGroup>
+
+</Project>
